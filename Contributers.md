@@ -10,7 +10,7 @@
 ## 예형빈 
 ### 201433695
 
-### Pace counting & UI 
+### Tagger catch system & Pace counting & UI 
 
 ***
 ## 홍건수 
