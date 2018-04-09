@@ -7,10 +7,10 @@
 ***
 
 ## It provide functions.
-* If seeker is near by hider, application count some seconds.
-* If time is overed. seeker catch hider.
+* If seeker is near by hider, app will inform hiders that seeker is near.
 * If Seeker catches all hiders, Seeker's win.
 * If time of game is overed, hider's win.
+* Hiders have to send their pictures to seekers regularly.
 
 ***
 
@@ -18,6 +18,4 @@
 
 1.BlueTooth
 
-2.GPS
-
-3.Android Programming 
+2.Android Programming 
