@@ -19,3 +19,23 @@
 1.BlueTooth
 
 2.Android Programming 
+
+***
+
+## Role
+
+1. 손승범 - Network
+
+2. 예형빈 - UI
+
+3. 홍건수 - Pace counting, Bluetooth
+
+***
+
+## Time Line
+
+~4/20 study about bluetooth, pace counting, network
+~5/4 develop fundamental functions and UI
+~5/25 develop remain functions
+~6/1 develop prototype and debugging
+~6/7 complete app
